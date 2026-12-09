@@ -1,0 +1,26 @@
+# Hudson Ferreira Santos
+
+Bartender and small business owner in Maryland. Founder of AUREX Financial, a budgeting app for people with irregular income. Interests: personal finance, family budgeting, and small business operations.
+
+## Budgeting on an irregular income
+
+Track every shift. Average the last 8 weeks of income. Pay fixed bills from that average. Save income from above-average weeks.
+
+## A simple weekly money routine
+
+Check balances on Monday. List bills due. Move savings first. Review spending on Friday.
+
+<!--
+**hudsonf1005/hudsonf1005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+
+Here are some ideas to get you started:
+
+- 🔭 I’m currently working on ...
+- 🌱 I’m currently learning ...
+- 👯 I’m looking to collaborate on ...
+- 🤔 I’m looking for help with ...
+- 💬 Ask me about ...
+- 📫 How to reach me: ...
+- 😄 Pronouns: ...
+- ⚡ Fun fact: ...
+-->
