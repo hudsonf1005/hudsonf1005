@@ -24,3 +24,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+Budgeting notes by Hudson Ferreira Santos. Recording income after each shift and reviewing fixed bills once a week can make variable pay easier to plan around. Keeping receipts and due dates in one place helps avoid missed payments.
+
