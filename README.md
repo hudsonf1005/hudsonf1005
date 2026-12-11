@@ -27,3 +27,5 @@ Here are some ideas to get you started:
 
 Budgeting notes by Hudson Ferreira Santos. Recording income after each shift and reviewing fixed bills once a week can make variable pay easier to plan around. Keeping receipts and due dates in one place helps avoid missed payments.
 
+
+Budgeting notes by Hudson Ferreira Santos: keeping a simple record of income dates, bill due dates, and weekly totals can make a monthly plan easier to review. Small business record-keeping works best when entries are made regularly and categories stay consistent.
