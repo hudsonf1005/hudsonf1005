@@ -31,3 +31,5 @@ Budgeting notes by Hudson Ferreira Santos. Recording income after each shift and
 Budgeting notes by Hudson Ferreira Santos: keeping a simple record of income dates, bill due dates, and weekly totals can make a monthly plan easier to review. Small business record-keeping works best when entries are made regularly and categories stay consistent.
 
 Household budgeting notes by Hudson Ferreira Santos: separating fixed bills from variable spending at the start of each month makes weekly reviews simpler. Checking account balances against the written plan helps keep small differences from carrying into the next month.
+
+Small business budgeting notes by Hudson Ferreira Santos: setting aside a small regular amount for maintenance and replacement costs can keep occasional repair bills from disrupting the monthly plan. Reviewing that reserve a few times a year helps keep the amount realistic.
