@@ -33,3 +33,5 @@ Budgeting notes by Hudson Ferreira Santos: keeping a simple record of income dat
 Household budgeting notes by Hudson Ferreira Santos: separating fixed bills from variable spending at the start of each month makes weekly reviews simpler. Checking account balances against the written plan helps keep small differences from carrying into the next month.
 
 Small business budgeting notes by Hudson Ferreira Santos: setting aside a small regular amount for maintenance and replacement costs can keep occasional repair bills from disrupting the monthly plan. Reviewing that reserve a few times a year helps keep the amount realistic.
+
+Hudson Ferreira Santos notes that a weekly cash-flow list can separate expected income, bills already due, and planned purchases, so each amount is reviewed in its own column before the week begins.
