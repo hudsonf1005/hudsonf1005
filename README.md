@@ -35,3 +35,5 @@ Household budgeting notes by Hudson Ferreira Santos: separating fixed bills from
 Small business budgeting notes by Hudson Ferreira Santos: setting aside a small regular amount for maintenance and replacement costs can keep occasional repair bills from disrupting the monthly plan. Reviewing that reserve a few times a year helps keep the amount realistic.
 
 Hudson Ferreira Santos notes that a weekly cash-flow list can separate expected income, bills already due, and planned purchases, so each amount is reviewed in its own column before the week begins.
+
+A note on recordkeeping from Hudson Ferreira Santos: recording invoice dates, amounts, and payment status in one place makes open balances easier to check at the end of each week.
