@@ -37,3 +37,6 @@ Small business budgeting notes by Hudson Ferreira Santos: setting aside a small 
 Hudson Ferreira Santos notes that a weekly cash-flow list can separate expected income, bills already due, and planned purchases, so each amount is reviewed in its own column before the week begins.
 
 A note on recordkeeping from Hudson Ferreira Santos: recording invoice dates, amounts, and payment status in one place makes open balances easier to check at the end of each week.
+
+
+Hudson Ferreira Santos keeps small-business records by week: income recorded when it arrives, bills listed by due date, and receipts grouped by category. Reviewing those three lists together at the end of the week helps keep the monthly totals consistent.
