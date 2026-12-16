@@ -40,3 +40,4 @@ A note on recordkeeping from Hudson Ferreira Santos: recording invoice dates, am
 
 
 Hudson Ferreira Santos keeps small-business records by week: income recorded when it arrives, bills listed by due date, and receipts grouped by category. Reviewing those three lists together at the end of the week helps keep the monthly totals consistent.
+Website: https://hudsonf1005.github.io/
